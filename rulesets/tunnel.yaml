@@ -1,5 +1,8 @@
 payload:
 - IP-CIDR,198.51.100.16/32,no-resolve
+- IP-CIDR,100.64.16.0/24,no-resolve
+- IP-CIDR,100.64.18.0/24,no-resolve
+- IP-CIDR,100.64.20.0/24,no-resolve
 - DOMAIN-SUFFIX,argotunnel.com
 - DOMAIN-SUFFIX,exp.direct
 - DOMAIN-SUFFIX,expo.dev
