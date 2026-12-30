@@ -1,5 +1,6 @@
 payload:
 # - DOMAIN-SUFFIX,tailscale.com
+- DOMAIN-REGEX,^derp\d+[a-z]?\.tailscale\.com$
 - DOMAIN-SUFFIX,ts.net
 - DOMAIN-SUFFIX,r2.cloudflarestorage.com
 # Microsoft
